@@ -1,0 +1,12 @@
+def func1():
+    pass
+
+func1()  # invoking the function or executing the function 
+
+def f2(a,b):    # a, b are variable which will be active with the function 
+    c = a + b 
+    print(a)
+    print(b)
+    print(c)
+    
+f2(3,5)

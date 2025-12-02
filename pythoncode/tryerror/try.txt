@@ -1,0 +1,28 @@
+try:
+    pass
+except:
+    error
+
+
+try:
+    action
+except:
+    action
+finally:
+    action
+
+try:
+    action
+except:
+    action
+else:
+    action
+finally:
+    action
+
+try:
+    pass
+except:
+    action
+except:
+    action

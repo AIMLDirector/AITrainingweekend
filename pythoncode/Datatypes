@@ -1,0 +1,17 @@
+Data types
+a = 2  # integar 
+b = 2.5  # floating 
+c = 3.5j  # complex( combination of number and strings)
+d = "kumar34213#"    # string 
+
+integar, float, complex, string
+
+
+f1 = 6
+f_1 = 7
+
+
+
+
+
+

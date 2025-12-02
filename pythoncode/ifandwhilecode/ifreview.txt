@@ -1,0 +1,86 @@
+if is a condition statement which is using do the validation and execute the step which meet the condition
+
+if condition:
+    actions
+else:
+    actions
+
+if condition:
+    actions
+elif condtion:
+    actions
+elif condtion:
+    actions
+elif condtion:
+    actions
+else:
+   actions
+
+a = 5
+b = 7
+
+Single condition validation:
+
+if a > b:
+    print("a is greater than b")
+else:
+    print("b is greater than a")
+
+if a > b:
+    print("a is greater than b")
+elif b > a:
+    print("b is greater than a")
+else:
+    print("Both a and b are equal")
+
+Multi condition validation
+a = 5
+b = 7
+c = 10
+
+multi condition : and, or 
+
+if a > b and a > c:   # both the condition should meet the requirment 
+    print("a is greater than b and c ")
+elif b > a and b > c:
+    print("b is greater than a and c")
+else:
+    print("c is greater than a and b")
+
+
+username = "kumar"
+password = "testpass"
+is_active = True
+role = support or operation 
+if (username == "kumar and password == "testpass") and (is_active == True):
+    print("login successful")
+else:
+    print("login failed")
+
+
+if (username == "kumar and password == "testpass") and (role == "support" or role == "operation"):
+    print("login successfull")
+else:
+    print()
+
+
+import subprocess 
+ 
+service = "httpd"
+
+status = subprocess.getoutput(f"systemctl is-active {service}")
+
+if status == "active":
+    print(f"{service} is running in the system")
+else:
+
+
+services = ["nginx", "docker", "mysql"]
+
+for i in services:
+  status = subprocess.getoutput(f"systemctl is-active {i}")
+  print (f"{i} is running on the system")
+
+import os
+import time
+import sys
