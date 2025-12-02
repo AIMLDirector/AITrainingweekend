@@ -1,0 +1,25 @@
+while loop : until the condition is met  it will be going in the infinite loop 
+
+when we are writing the code we need to make the condition is getting succeed or failure 
+else it will be infinite loop
+
+We should not write this logic
+
+i =0
+while True:
+    i++ 
+    print(i)
+
+1
+2
+3
+4
+
+1000
+10,000
+
+
+
+
+
+
